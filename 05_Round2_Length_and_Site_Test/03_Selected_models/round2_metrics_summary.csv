@@ -1,4 +1,0 @@
-model,pep_mean_plddt,min_pep_to_groove_dist,com_dist,pep_contact_res_n,groove_contact_res_n
-S633A_11aa_ef3ad_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,74.442,2.044,5.637,9,16
-WT_15aa_f5c32_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,72.323,1.887,4.771,14,23
-15aaS633E_be9c3_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb,62.064,1.526,8.341,10,15

@@ -1,3 +1,0 @@
-# Figure 1 Caption
-
-Figure 1. Study-design overview of the HDAC4 peptide modelling strategy. The matched 11-aa core comparison tested WT, S633D, S633E and P634A to define how motif mutations altered the predicted YWHAB complex. Additional controls, including S633A, S632A, S632A/S633A, S632A/S633E and RmotifA, were used to test side-chain removal, adjacent-serine register ambiguity and upstream motif contribution. A separate 15-aa WT versus S633E comparison was retained only as a peptide-length sensitivity test, because changing peptide length introduced an extra variable into the comparison. Throughout the study, S633D and S633E were interpreted as imperfect phosphomimetic substitutions rather than true phosphoserine models.

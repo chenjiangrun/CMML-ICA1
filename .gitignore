@@ -1,0 +1,14 @@
+*
+!.gitignore
+!README.md
+!04_Model_Screening/
+04_Model_Screening/*
+!04_Model_Screening/selected_models/
+04_Model_Screening/selected_models/*
+!04_Model_Screening/selected_models/*.py
+!05_Round4_Register_and_Motif_Test/
+05_Round4_Register_and_Motif_Test/*
+!05_Round4_Register_and_Motif_Test/analyze_all_results.py
+!06_Figures/
+06_Figures/*
+!06_Figures/*.py
