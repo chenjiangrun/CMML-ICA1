@@ -1,0 +1,12 @@
+model_id,raw_id,round,mutation_class,peptide,peptide_len,rank1_pdb,rank1_peptide_mean_plddt_from_pdb,min_peptide_to_pocket_dist,min_peptide_to_key_pocket_dist,peptide_pocket_com_dist,peptide_contact_residue_count,pocket_contact_residue_count,contact_atom_pairs_le_4A,clash_atom_pairs_le_2A
+P634A_11aa,P634A_1e00f,round1_reference,motif_proline_loss,PLSRAQSSAAS,11,P634A_1e00f_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,64.471,2.086,2.086,4.856,10,14,89,0
+S633D_11aa,S633D_68b46,round1_reference,phosphomimetic,PLSRAQSDPAS,11,S633D_68b46_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,75.45,1.212,1.36,4.125,10,13,100,4
+S633E_11aa,S633E_80da4,round1_reference,phosphomimetic,PLSRAQSEPAS,11,S633E_80da4_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb,73.712,1.676,1.698,5.092,9,14,103,3
+WT_11aa,WT_unphospho_ba4b9,round1_reference,WT_control,PLSRAQSSPAS,11,WT_unphospho_ba4b9_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb,75.282,1.185,1.185,4.728,9,14,99,3
+S633E_15aa,15aaS633E_be9c3,round2_length_site,phosphomimetic,HRPLSRAQSEPASAT,15,15aaS633E_be9c3_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb,62.064,1.655,1.655,6.659,10,15,106,2
+S633A_11aa,S633A_11aa_ef3ad,round2_length_site,phosphosite_loss,PLSRAQSAPAS,11,S633A_11aa_ef3ad_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,74.442,2.044,2.044,4.024,9,14,75,0
+WT_15aa,WT_15aa_f5c32,round2_length_site,WT_control,HRPLSRAQSSPASAT,15,WT_15aa_f5c32_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,72.323,1.887,1.887,3.74,11,16,87,1
+RmotifA_11aa,RmotifA_11aa_ff846,round4_register_motif,motif_arginine_loss,PLSAAQSSPAS,11,RmotifA_11aa_ff846_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb,75.915,1.913,1.913,2.904,10,15,85,1
+S632A_11aa,S632A_11aa_c727a,round4_register_motif,register_test,PLSRAQASPAS,11,S632A_11aa_c727a_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb,73.275,2.144,2.144,4.007,10,14,79,0
+S632A_S633A_11aa,S632A_S633A_11aa_1ecf7,round4_register_motif,double_serine_register,PLSRAQAAPAS,11,S632A_S633A_11aa_1ecf7_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb,72.375,2.23,2.266,4.131,9,13,78,0
+S632A_S633E_11aa,S632A_S633E_11aa_440b8,round4_register_motif,double_serine_register,PLSRAQAEPAS,11,S632A_S633E_11aa_440b8_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb,73.127,1.965,1.965,4.247,10,13,80,1

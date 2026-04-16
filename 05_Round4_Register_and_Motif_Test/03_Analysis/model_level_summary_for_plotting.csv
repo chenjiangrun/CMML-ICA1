@@ -1,0 +1,12 @@
+model_id,round,mutation_class,peptide,peptide_len,rank1_peptide_plddt,mean_all_rank_peptide_plddt,rank1_inter_chain_pae,mean_all_rank_inter_chain_pae,rank1_peptide_pocket_com_dist,rank1_peptide_contact_residue_count,rank1_pocket_contact_residue_count,rank1_clash_atom_pairs_le_2A
+P634A_11aa,round1_reference,motif_proline_loss,PLSRAQSSAAS,11,63.273,60.105,10.669,11.545,4.856,10,14,0
+RmotifA_11aa,round4_register_motif,motif_arginine_loss,PLSAAQSSPAS,11,76.015,71.381,8.531,9.61,2.904,10,15,1
+S632A_11aa,round4_register_motif,register_test,PLSRAQASPAS,11,73.094,69.97,8.712,9.759,4.007,10,14,0
+S632A_S633A_11aa,round4_register_motif,double_serine_register,PLSRAQAAPAS,11,72.752,69.917,9.135,9.838,4.131,9,13,0
+S632A_S633E_11aa,round4_register_motif,double_serine_register,PLSRAQAEPAS,11,72.415,67.375,8.868,10.163,4.247,10,13,1
+S633A_11aa,round2_length_site,phosphosite_loss,PLSRAQSAPAS,11,74.777,73.904,8.77,9.097,4.024,9,14,0
+S633D_11aa,round1_reference,phosphomimetic,PLSRAQSDPAS,11,75.054,72.763,9.001,9.356,4.125,10,13,4
+S633E_11aa,round1_reference,phosphomimetic,PLSRAQSEPAS,11,73.021,71.262,9.44,9.702,5.092,9,14,3
+S633E_15aa,round2_length_site,phosphomimetic,HRPLSRAQSEPASAT,15,63.295,62.373,11.245,11.299,6.659,10,15,2
+WT_11aa,round1_reference,WT_control,PLSRAQSSPAS,11,75.454,72.838,8.943,9.29,4.728,9,14,3
+WT_15aa,round2_length_site,WT_control,HRPLSRAQSSPASAT,15,74.759,67.87,8.734,10.182,3.74,11,16,1

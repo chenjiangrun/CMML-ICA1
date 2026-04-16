@@ -1,0 +1,85 @@
+2026-04-14 11:30:22,854 Running on GPU
+2026-04-14 11:30:23,227 Found 5 citations for tools or databases
+2026-04-14 11:30:23,228 Query 1/1: S633D_68b46 (length 257)
+2026-04-14 11:30:23,523 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:30:33,836 Sleeping for 5s. Reason: RUNNING
+2026-04-14 11:30:39,118 Sleeping for 10s. Reason: RUNNING
+2026-04-14 11:30:49,480 Sleeping for 6s. Reason: RUNNING
+2026-04-14 11:30:55,756 Sleeping for 6s. Reason: RUNNING
+2026-04-14 11:31:02,039 Sleeping for 7s. Reason: RUNNING
+2026-04-14 11:31:09,337 Sleeping for 5s. Reason: RUNNING
+2026-04-14 11:31:14,619 Sleeping for 7s. Reason: RUNNING
+2026-04-14 11:31:23,110 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:31:33,398 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:31:38,683 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:31:46,016 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:31:51,305 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:31:57,578 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:32:05,887 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:32:11,167 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:32:16,451 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:32:21,748 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:32:27,059 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:32:34,397 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:32:43,748 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:32:52,046 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:32:59,343 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:33:07,627 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:33:13,971 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:33:24,272 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:33:34,562 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:33:40,831 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:33:50,121 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:34:00,408 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:34:09,679 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:34:19,968 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:34:30,327 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:34:39,604 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:34:46,898 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:34:53,256 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:35:02,556 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:35:07,875 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:35:13,139 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:35:20,415 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:35:30,767 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:35:36,054 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:35:44,315 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:35:52,594 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:35:58,886 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:36:07,174 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:36:15,465 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:36:23,753 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:36:32,029 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:36:40,314 Sleeping for 9s. Reason: PENDING
+2026-04-14 11:36:49,598 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:36:55,876 Sleeping for 7s. Reason: PENDING
+2026-04-14 11:37:03,170 Sleeping for 6s. Reason: PENDING
+2026-04-14 11:37:09,448 Sleeping for 8s. Reason: PENDING
+2026-04-14 11:37:17,748 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:37:23,096 Sleeping for 5s. Reason: PENDING
+2026-04-14 11:37:28,388 Sleeping for 10s. Reason: PENDING
+2026-04-14 11:37:38,724 Sleeping for 10s. Reason: RUNNING
+2026-04-14 11:37:49,005 Sleeping for 10s. Reason: RUNNING
+2026-04-14 11:38:01,242 Setting max_seq=508, max_extra_seq=1542
+2026-04-14 11:39:13,207 alphafold2_multimer_v3_model_1_seed_000 recycle=0 pLDDT=89.9 pTM=0.873 ipTM=0.817
+2026-04-14 11:40:09,712 alphafold2_multimer_v3_model_1_seed_000 recycle=1 pLDDT=90.6 pTM=0.881 ipTM=0.817 tol=0.37
+2026-04-14 11:40:09,713 alphafold2_multimer_v3_model_1_seed_000 took 120.3s (1 recycles)
+2026-04-14 11:40:31,978 alphafold2_multimer_v3_model_2_seed_000 recycle=0 pLDDT=90.3 pTM=0.879 ipTM=0.816
+2026-04-14 11:40:52,877 alphafold2_multimer_v3_model_2_seed_000 recycle=1 pLDDT=90.8 pTM=0.886 ipTM=0.816 tol=0.304
+2026-04-14 11:40:52,878 alphafold2_multimer_v3_model_2_seed_000 took 43.0s (1 recycles)
+2026-04-14 11:41:13,474 alphafold2_multimer_v3_model_3_seed_000 recycle=0 pLDDT=91 pTM=0.884 ipTM=0.828
+2026-04-14 11:41:34,149 alphafold2_multimer_v3_model_3_seed_000 recycle=1 pLDDT=91.8 pTM=0.891 ipTM=0.841 tol=0.41
+2026-04-14 11:41:34,149 alphafold2_multimer_v3_model_3_seed_000 took 41.1s (1 recycles)
+2026-04-14 11:41:55,350 alphafold2_multimer_v3_model_4_seed_000 recycle=0 pLDDT=90.7 pTM=0.886 ipTM=0.83
+2026-04-14 11:42:16,447 alphafold2_multimer_v3_model_4_seed_000 recycle=1 pLDDT=91.5 pTM=0.892 ipTM=0.841 tol=0.338
+2026-04-14 11:42:16,448 alphafold2_multimer_v3_model_4_seed_000 took 42.1s (1 recycles)
+2026-04-14 11:42:37,495 alphafold2_multimer_v3_model_5_seed_000 recycle=0 pLDDT=90.1 pTM=0.884 ipTM=0.811
+2026-04-14 11:42:58,242 alphafold2_multimer_v3_model_5_seed_000 recycle=1 pLDDT=90.7 pTM=0.889 ipTM=0.816 tol=0.491
+2026-04-14 11:42:58,243 alphafold2_multimer_v3_model_5_seed_000 took 41.6s (1 recycles)
+2026-04-14 11:42:58,401 reranking models by 'multimer' metric
+2026-04-14 11:42:58,401 rank_001_alphafold2_multimer_v3_model_4_seed_000 pLDDT=91.5 pTM=0.892 ipTM=0.841
+2026-04-14 11:42:58,402 rank_002_alphafold2_multimer_v3_model_3_seed_000 pLDDT=91.8 pTM=0.891 ipTM=0.841
+2026-04-14 11:42:58,402 rank_003_alphafold2_multimer_v3_model_5_seed_000 pLDDT=90.7 pTM=0.889 ipTM=0.816
+2026-04-14 11:42:58,402 rank_004_alphafold2_multimer_v3_model_2_seed_000 pLDDT=90.8 pTM=0.886 ipTM=0.816
+2026-04-14 11:42:58,402 rank_005_alphafold2_multimer_v3_model_1_seed_000 pLDDT=90.6 pTM=0.881 ipTM=0.817
+2026-04-14 11:42:59,628 Done

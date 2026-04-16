@@ -1,0 +1,11 @@
+comparison,model,rank_or_source,mean_peptide_plddt,mean_interchain_pae,ranking_score,iptm,ptm,notes
+AF3_vs_AF3,WT_11aa_AF3,model_0,62.43,10.63,0.81,0.74,0.89,"AF3 WT rank-1 reference"
+AF3_vs_AF3,pS633_11aa_AF3,model_0,54.25,10.42,0.82,0.74,0.89,"True phosphoserine at peptide position 8 (CCD_SEP)"
+AF2_reference,WT_11aa_AF2,rank_001,75.45,8.94,,,,"Previous AlphaFold2-multimer WT rank-1"
+AF2_reference,S633D_11aa_AF2,rank_001,75.05,9.00,,,,"Phosphomimetic control"
+AF2_reference,S633E_11aa_AF2,rank_001,73.02,9.44,,,,"Phosphomimetic control"
+AF2_reference,P634A_11aa_AF2,rank_001,63.27,10.67,,,,"Motif-disrupting control"
+AF2_reference_mean5,WT_11aa_AF2,mean_all_5,72.84,9.29,,,,"Previous AlphaFold2-multimer WT all-rank mean"
+AF2_reference_mean5,S633D_11aa_AF2,mean_all_5,72.76,9.36,,,,"Previous AlphaFold2-multimer mean"
+AF2_reference_mean5,S633E_11aa_AF2,mean_all_5,71.26,9.70,,,,"Previous AlphaFold2-multimer mean"
+AF2_reference_mean5,P634A_11aa_AF2,mean_all_5,60.10,11.54,,,,"Previous AlphaFold2-multimer mean"

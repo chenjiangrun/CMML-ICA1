@@ -1,0 +1,12 @@
+model_id,reference_model_id,peptide_len,aligned_chainA_ca_rmsd,aligned_peptide_ca_rmsd_to_reference
+P634A_11aa,WT_11aa,11,0.753,4.156
+S633D_11aa,WT_11aa,11,0.672,3.351
+S633E_11aa,WT_11aa,11,0.479,1.75
+WT_11aa,WT_11aa,11,0.0,0.0
+S633E_15aa,WT_15aa,15,0.772,6.427
+S633A_11aa,WT_11aa,11,0.713,3.64
+WT_15aa,WT_15aa,15,0.0,0.0
+RmotifA_11aa,WT_11aa,11,0.502,3.827
+S632A_11aa,WT_11aa,11,0.443,3.771
+S632A_S633A_11aa,WT_11aa,11,0.735,3.573
+S632A_S633E_11aa,WT_11aa,11,0.419,4.041
